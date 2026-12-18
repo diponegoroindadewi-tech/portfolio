@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A small bend in the road | Inda Diponegoro</title>
+    <meta name="description" content="An open-source investigation into how a satellite video from Petobo, Palu, was shared as footage of the 2022 Cianjur earthquake." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" crossorigin href="./assets/index-slm9ERsG.css">
+    <link rel="stylesheet" crossorigin href="./assets/article-Bef-OuGj.css">
+  </head>
+  <body class="article-page">
+    <nav class="article-nav" aria-label="Portfolio">
+      <a class="article-brand" href="./index.html">Inda Diponegoro</a>
+      <a href="./index.html#petobo-cianjur">Back to Work</a>
+    </nav>
+    <main>
+      <article class="investigation-article" aria-labelledby="article-title">
+        <header class="article-header">
+          <p class="article-kicker">Open-source investigation</p>
+          <h1 id="article-title">A small bend <em>in the road.</em></h1>
+          <p class="article-summary">How a satellite video from Palu ended up labelled Cianjur.</p>
+          <p class="article-byline">Inda Diponegoro</p>
+        </header>
+
+        <p>
+          It would have been easy to take the word <em>Cianjur</em> for granted. It was right
+          there, in a red box over a satellite view of a neighbourhood. The earthquake had just happened.
+          Put those two things together and the video feels like it explains itself. I kept
+          wondering how much of that feeling came from the one word someone had put on screen.
+        </p>
+        <p>
+          BMKG dates the magnitude 5.6 Cianjur earthquake to 21 November 2022. The post claimed
+          that the ground movement in the video took place in Cianjur after that earthquake.
+          That gave me two things to check. Where was the neighbourhood, and when was the
+          footage already available?
+          <a class="article-ref" href="https://content.bmkg.go.id/wp-content/uploads/Analisis-gempabumi-Cianjur_Supendi-dkk.-2022_rev-1.pdf">BMKG earthquake analysis</a>
+        </p>
+
+        <figure class="article-overlay" id="compare-evidence" aria-labelledby="overlay-label">
+          <div class="article-image article-image-reference" id="petobo-overlay">
+            <img src="./assets/petobo-digitalglobe-CzmgiqyO.jpg" width="1223" height="409"
+              alt="Petobo satellite imagery aligned with the 2022 TikTok screenshot." />
+            <div class="article-overlay-reference-pins" aria-hidden="true">
+              <span class="article-pin" style="--x: 11%; --y: 91%">C</span>
+            </div>
+            <div class="article-image-claim article-overlay-top">
+              <img id="reverse-search-source" src="./assets/petobo-tiktok-KIA9eVSy.jpg" width="414" height="896" alt="" />
+              <span class="article-pin" style="--x: 11%; --y: 86%" aria-hidden="true">C</span>
+            </div>
+            <span class="article-overlay-divider" aria-hidden="true"></span>
+            <span class="article-pin" style="--x: 13%; --y: 14%" aria-hidden="true">A</span>
+            <span class="article-pin" style="--x: 64%; --y: 27%" aria-hidden="true">B</span>
+          </div>
+          <figcaption>
+            <label id="overlay-label" for="evidence-reveal">Compare the aligned images</label>
+            <input type="range" id="evidence-reveal" min="0" max="100" value="50"
+              aria-controls="petobo-overlay" aria-describedby="overlay-hint evidence-caption" aria-valuetext="50% TikTok screenshot" />
+            <div class="article-overlay-scale" id="overlay-hint">
+              <span>Petobo · 17 Aug 2018</span><span>TikTok · 2022 claim</span>
+            </div>
+            <p id="evidence-caption" class="article-overlay-legend"><strong>A</strong> Dark plots · <strong>B</strong> Road bend · <strong>C</strong> Boundary between open ground and rooftops.</p>
+            <p class="article-overlay-legend">
+              <a class="article-ref" href="https://www.merdeka.com/cek-fakta/cek-fakta-hoaks-video-pergerakan-tanah-pascagempa-guncang-cianjur.html">TikTok screenshot via Merdeka</a>
+              · <a class="article-ref" href="https://blogs.worldbank.org/en/eastasiapacific/three-years-four-lessons-learned-post-disaster-recovery-central-sulawesi-indonesia">DigitalGlobe imagery via the World Bank</a>
+            </p>
+            <button id="download-search-crop" class="article-crop-button" type="button" hidden>Download crop for reverse image search</button>
+          </figcaption>
+        </figure>
+
+        <h2 id="search-trail">What I could search from the post</h2>
+        <p>
+          I used the text and the image as separate leads. The overlay gave me <em>pergeseran tanah</em>
+          and <em>gempa di Cianjur</em>. The caption repeated <em>gempa cianjur</em> with hashtags.
+          Searching those terms together found records of the claim. For earlier copies, I dropped
+          the claimed location and searched for the visible phenomenon, adding <em>citra satelit</em>
+          and <em>likuifaksi</em>. Once Petobo surfaced as a candidate, I used the name to find the
+          KompasTV archive. The search trail gave me a location to test against the image.
+          <a class="article-ref" href="https://www.komdigi.go.id/berita/berita-hoaks/detail/disinformasi-video-pergeseran-tanah-saat-gempa-di-cianjur">Komdigi’s record of the claim</a>
+        </p>
+
+        <details class="article-method">
+          <summary>How I’d search a video by image</summary>
+          <p>
+            I’d save the thumbnail and the first clear frame after any title card, then take another
+            frame where the road and plots are visible. I’d note each timestamp, crop out captions and
+            app controls, and search the full frame and crop separately in Google Lens or Yandex Images.
+            I’d open any older result and check the publisher, date, and landmarks on the page itself.
+            <a class="article-ref" href="https://support.google.com/websearch/answer/1325808">Google Lens image search</a>
+          </p>
+        </details>
+        <p>
+          AFP reported finding the 2018 upload through reverse image and keyword searches. Tirto
+          reported using Yandex on a screenshot from a circulating reel and following up with keyword
+          searches for the KompasTV upload. I used those published leads to locate comparison material,
+          then checked the terrain and the archive independently.
+          <a class="article-ref" href="https://periksafakta.afp.com/doc.afp.com.32VB3BH">AFP’s search method</a>
+          · <a class="article-ref" href="https://tirto.id/video-diklaim-peristiwa-pergeseran-tanah-di-cianjur-gzcq">Tirto’s Yandex search</a>
+        </p>
+
+        <h2>Following the road</h2>
+        <p>
+          The detail I kept coming back to was a little bend in the road. I took the part of
+          the TikTok screenshot where you can still see the ground and compared it with
+          DigitalGlobe’s image of Petobo, published by the World Bank. Once the views were at
+          a similar scale, I could see two dark rectangular plots to the left of the bend.
+          Farther down, a patch of open ground met a dense row of rooftops. I’ve marked the
+          three spots in the images above so you can look for yourself.
+        </p>
+
+        <p>
+          I used the areas around the two dark plots (A) and the road bend (B) to find one
+          scale and one position for the whole screenshot. Then I kept that alignment fixed
+          and checked the third area (C). The best nearby match for C was about nine pixels
+          lower than predicted on the reference image. You can see the shift near the bottom
+          of the overlay, while the features near A and B stay more closely aligned.
+          <a class="article-ref" href="https://blogs.worldbank.org/content/dam/sites/blogs/img/detail/mgr/central_sulawesi_recovery_2_jpg.png">Full before-and-after image</a>
+        </p>
+
+        <p>
+          The World Bank shows Petobo on two dates. I ran the same alignment check against its
+          17 August and 1 October 2018 panels. The road and plots matched more closely in the
+          August image, taken before the ground shifted. That helps identify what part of the
+          sequence the TikTok screenshot shows. I checked the age of the clip separately.
+        </p>
+        <details class="article-method">
+          <summary>How I tested the match</summary>
+          <p>
+            I converted both images to greyscale and reduced broad brightness differences
+            before comparing small areas. I used normalised cross-correlation to measure
+            the similarity of local image detail. A and B set a uniform scale and offset.
+            For the August panel, the fitted overlay uses 57% of the screenshot’s original
+            scale. I compared C at the predicted position and searched 15 pixels in each
+            direction to see how far the best nearby match shifted.
+          </p>
+          <p>
+            The screenshot includes compression and on-screen text. The comparison tests
+            specific areas in two known reference images. The video archive supplies separate
+            evidence about when the clip was already public.
+          </p>
+        </details>
+
+        <h2>The date the clip had to beat</h2>
+        <p>
+          KompasTV had already published the Petobo clip in October 2018. AFP traced it to a
+          post from that month by Sutopo Purwo Nugroho, then a spokesperson for Indonesia’s
+          disaster agency. AFP also published a side-by-side comparison of the old clip and the
+          version that circulated in 2022. By the time the Cianjur earthquake happened, the
+          footage had been publicly available for four years.
+          <a class="article-ref" href="https://www.youtube.com/watch?v=SAOiKNGYx5w">KompasTV archive</a>
+          · <a class="article-ref" href="https://factcheck.afp.com/doc.afp.com.32TH2FQ">AFP’s frame comparison</a>
+        </p>
+        <p>
+          The clip labelled Cianjur shows satellite imagery of Petobo associated with the
+          2018 Palu earthquake. The sources establish the location and put the clip in
+          circulation by October 2018. Who first added the Cianjur label, and why they did it,
+          remains unclear.
+        </p>
+        <p>
+          If this clip landed in my queue, I’d want the older upload, its date, and two
+          frames I could line up myself. I started with one word in a red box. I ended
+          up trusting a little bend in the road because I could see it in both places.
+        </p>
+      </article>
+    </main>
+    <script>
+      const evidenceReveal = document.getElementById('evidence-reveal')
+      const petoboOverlay = document.getElementById('petobo-overlay')
+
+      function updateEvidenceReveal() {
+        const revealed = evidenceReveal.value + '%'
+        petoboOverlay.style.setProperty('--reveal', revealed)
+        evidenceReveal.setAttribute('aria-valuetext', revealed + ' TikTok screenshot')
+      }
+
+      evidenceReveal.addEventListener('input', updateEvidenceReveal)
+      updateEvidenceReveal()
+
+      const searchCrop = document.getElementById('download-search-crop')
+      const searchSource = document.getElementById('reverse-search-source')
+      searchCrop.addEventListener('click', async () => {
+        await searchSource.decode()
+        const canvas = document.createElement('canvas')
+        canvas.width = 342
+        canvas.height = 335
+        canvas.getContext('2d').drawImage(searchSource, 0, 230, 342, 335, 0, 0, 342, 335)
+        canvas.toBlob(blob => {
+          if (!blob) return
+          const url = URL.createObjectURL(blob)
+          const link = document.createElement('a')
+          link.href = url
+          link.download = 'petobo-reverse-image-search-crop.png'
+          link.click()
+          setTimeout(() => URL.revokeObjectURL(url), 1000)
+        })
+      })
+      searchSource.decode().then(() => { searchCrop.hidden = false }).catch(() => {})
+    </script>
+  </body>
+</html>

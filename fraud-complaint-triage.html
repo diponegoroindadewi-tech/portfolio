@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A reproducible financial crime analytics study testing which fraud complaints to review first under a fixed review budget." />
+  <title>Which 50 complaints should we review first? | Inda Diponegoro</title>
+  <script type="module" crossorigin src="./assets/triage-Cx-QVvsT.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="stylesheet" crossorigin href="./assets/triage-C4BPUWkM.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-slm9ERsG.css">
+  <link rel="stylesheet" crossorigin href="./assets/article-Bef-OuGj.css">
+</head>
+<body class="article-page">
+  <nav class="article-nav" aria-label="Portfolio">
+    <a class="article-brand" href="./index.html">Inda Diponegoro</a>
+    <a href="./index.html#fraud-complaint-triage">Back to Work</a>
+  </nav>
+  <main>
+    <article class="investigation-article" aria-labelledby="article-title">
+      <header class="article-header">
+        <p class="article-kicker">Financial crime analytics · Synthetic study</p>
+        <h1 id="article-title">Which 50 complaints <em>should we review first?</em></h1>
+        <p class="article-summary">I tested whether ranking fraud complaints by the evidence available at intake would surface more useful leads within the same review budget.</p>
+        <p class="article-byline">Inda Diponegoro</p>
+      </header>
+
+      <section class="triage-comparison" aria-labelledby="comparison-title">
+        <h2 id="comparison-title">Two queues, one review budget</h2>
+        <p class="triage-caption">Held-out week · 1,000 reports · 740 review candidates · 112 simulated leads worth follow-up</p>
+        <div id="capacity-control" hidden>
+          <label for="capacity">Review capacity <output id="capacity-value" for="capacity">50</output></label>
+          <input id="capacity" type="range" min="25" max="100" value="50" />
+          <div class="triage-range-labels" aria-hidden="true"><span>25 cases</span><span>100 cases</span></div>
+        </div>
+        <div class="triage-bars">
+          <div class="triage-bar">
+            <strong>Arrival order</strong>
+            <span id="fifo-result">9 of 50 reviews</span>
+            <meter id="fifo-meter" min="0" max="50" value="9" aria-label="Leads found in arrival order"></meter>
+          </div>
+          <div class="triage-bar triage-bar-ranked">
+            <strong>Evidence ranking</strong>
+            <span id="ranked-result">34 of 50 reviews</span>
+            <meter id="ranked-meter" min="0" max="50" value="34" aria-label="Leads found with evidence ranking"></meter>
+          </div>
+        </div>
+        <p id="comparison-result" role="status">Evidence ranking surfaced 25 more review-worthy leads in the first 50 reviews. It reached 34 of the 112 review-worthy leads in the synthetic week.</p>
+        <details class="triage-audit" id="audit-panel">
+          <summary>Inspect a lead the score missed</summary>
+          <p id="missed-case">W2-E579 · Fake storefront. It arrived second, but the score ranked it 159th. It had a matching identifier from one source and no supporting record at intake. Later simulated follow-up corroborated the concern.</p>
+          <p id="recovered-case">Move the review cutoff to see which leads pass it under each queue.</p>
+        </details>
+        <p id="interactive-error" class="triage-caption" hidden>The interactive data could not load. The results for 50 reviews are shown above.</p>
+      </section>
+
+      <h2>What counts as one lead?</h2>
+      <p>I started with the queue itself. Two posts can be copies of the same source item, and two original complaints can point to one case. In SQL, I grouped records by week, verified entity identifier, and allegation type. I kept the earliest copy of each source item for evidence and counted independent sources separately. In the held-out week, 130 of the 1,000 reports were reprints and the intake collapsed to 740 review candidates.</p>
+      <p>Entity identifiers are supplied in the simulation. Matching ambiguous business names and checking whether two publishers relied on the same original account would be separate validation tasks with real data.</p>
+
+      <h2>How I tested the ranking</h2>
+      <p>I compared two queues over the same weekly snapshot. The first sorted candidates by their first report date. The second gave a point each to a matching identifier and a supporting record, plus one point per additional independent source up to two. Arrival order broke ties. I could inspect the score for every candidate.</p>
+      <p>Week one was for development. Four weight settings each surfaced 27 review-worthy leads in their first 50 slots, so I kept the equal-weight score. I froze it before applying it to week two. The outcome was a simulated follow-up result based on hidden case facts, kept out of the scoring query. A positive outcome means the case warranted further review. The generator gives stronger intake evidence to some genuine leads and weaker evidence to others, so the result measures performance under those assumptions.</p>
+
+      <h2>What I’d take to a review meeting</h2>
+      <p>At 50 reviews, useful leads accounted for <strong>68% of the ranked queue</strong> and <strong>18% of the arrival-order queue</strong>. That is 34 versus 9 leads surfaced for the same work. The ranking still left 78 of 112 review-worthy leads outside the cutoff. One arrived second with a matching identifier and no supporting record. Follow-up would have changed its assessment, but the ranking pushed it down to position 159.</p>
+      <p>I’d test reserving a few review slots for older or underdocumented cases. I’d then check whether the extra coverage is worth the slots it takes from the ranked queue, using a fresh week and a sample of cases below the cutoff. The synthetic results are a reason to test that change with independent investigator labels.</p>
+
+      <h2>Reproduce the results</h2>
+      <p>Download and extract the FCC project, then run <code>python3 -m fcc</code> from the FCC folder. The ZIP includes the Python package, SQL query, notebook, tests, and a standalone dashboard.</p>
+      <ul class="triage-downloads">
+        <li><a href="./FCC/FCC.zip" download>Download FCC.zip</a></li>
+        <li><a href="./FCC/triage-results.json" download>Results JSON</a></li>
+      </ul>
+    </article>
+  </main>
+</body>
+</html>

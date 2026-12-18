@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A worked financial crime analytics case on transaction monitoring thresholds, coverage, and governance by Inda Diponegoro." />
+  <title>The alerts we would lose | Inda Diponegoro</title>
+  <script type="module" crossorigin src="./assets/modulepreload-polyfill-B5Qt9EMX.js"></script>
+  <script type="module" crossorigin src="./assets/financial-investigation-Bc9W1zI6.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/financial-investigation-D28EXnir.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-slm9ERsG.css">
+  <link rel="stylesheet" crossorigin href="./assets/article-Bef-OuGj.css">
+</head>
+<body class="article-page">
+  <nav class="article-nav" aria-label="Portfolio">
+    <a class="article-brand" href="./index.html">Inda Diponegoro</a>
+    <a href="./index.html#transaction-monitoring-calibration">Back to Work</a>
+  </nav>
+  <main>
+    <article class="investigation-article financial-investigation" aria-labelledby="article-title">
+      <header class="article-header">
+        <p class="article-kicker">Transaction monitoring calibration · Worked fictional case</p>
+        <h1 id="article-title">The alerts <em>we would lose.</em></h1>
+        <p class="article-summary">A rule change gives a fictional bank 27 fewer alerts and six more cases worth a closer look. I followed the alerts it would drop before deciding what to recommend.</p>
+        <p class="article-byline">Inda Diponegoro</p>
+      </header>
+
+      <section class="assessment-comparison" aria-labelledby="comparison-title">
+        <h2 id="comparison-title">What changes at the cutoff</h2>
+        <p class="payment-ref">Illustrative held-out month · One review unit per customer-week</p>
+        <div class="assessment-controls" role="group" aria-label="Compare monitoring rule configurations" hidden>
+          <button type="button" data-assessment="baseline" aria-controls="baseline" aria-pressed="true">Baseline rule</button>
+          <button type="button" data-assessment="segmented" aria-controls="segmented" aria-pressed="false">Segmented thresholds</button>
+          <button type="button" data-assessment="decision" aria-controls="decision" aria-pressed="false">Review decision</button>
+        </div>
+        <div class="assessment-panel" id="baseline">
+          <h3>One threshold for both customer segments</h3>
+          <div class="investigation-table-wrap">
+            <table class="investigation-table">
+              <caption>Cases surfaced out of all cases worth follow-up in the example</caption>
+              <thead><tr><th scope="col">Segment</th><th scope="col">Alerts</th><th scope="col">Cases surfaced</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Retail</th><td>120</td><td>24 of 40</td></tr>
+                <tr><th scope="row">Small business</th><td>180</td><td>30 of 44</td></tr>
+                <tr><th scope="row">Total</th><td>300</td><td>54 of 84</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="assessment-panel" id="segmented">
+          <h3>Lower retail cutoff and higher small-business cutoff</h3>
+          <div class="investigation-table-wrap">
+            <table class="investigation-table">
+              <caption>Same population, time period and case labels</caption>
+              <thead><tr><th scope="col">Segment</th><th scope="col">Alerts</th><th scope="col">Cases surfaced</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Retail</th><td>155</td><td>32 of 40</td></tr>
+                <tr><th scope="row">Small business</th><td>118</td><td>28 of 44</td></tr>
+                <tr><th scope="row">Total</th><td>273</td><td>60 of 84</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="assessment-panel" id="decision">
+          <h3>Proceed to shadow testing. Keep the baseline live.</h3>
+          <dl>
+            <dt>Retail</dt><dd>35 extra alerts surface eight additional cases worth follow-up. Check that operations can absorb the additional retail reviews.</dd>
+            <dt>Small business</dt><dd>62 fewer alerts include two cases the baseline would have surfaced. One involves a first-time beneficiary and a sharp departure from the customer’s profile.</dd>
+            <dt>Combined</dt><dd>27 fewer alerts and six more useful leads overall. The improvement masks the decline in small-business coverage.</dd>
+          </dl>
+        </div>
+      </section>
+
+      <h2 id="scope">First, define what the rule should see</h2>
+      <p>Imagine I am scoping a calibration review for a bank with one rule for unusually large outgoing transfers relative to expected weekly activity. A household and a small distributor can both register a spike, for different reasons. I chose the customer-week as the review unit so multiple payments from the same customer do not inflate the workload. I would aggregate linked accounts before scoring and use the customer segment recorded at the time of the payment.</p>
+      <p>The question for operations is how many more files they would need to review. The question for compliance is which cases would move out of view. I would agree those measures, the risk cases to protect, and the decision criteria before looking at results.</p>
+
+      <details class="investigation-document investigation-note">
+        <summary><span class="payment-ref">01 · Data and methodology</span><strong>Open the proposed validation plan</strong></summary>
+        <dl>
+          <dt>Reconcile inputs</dt><dd>Check transaction counts and amounts against source totals. Deduplicate on the transaction ID, check account-to-customer mappings, and report missing segment or profile data separately.</dd>
+          <dt>Prevent look-ahead</dt><dd>Build profiles using activity available before each scored week. Select thresholds on the development period, freeze the configuration, and replay it on a later period.</dd>
+          <dt>Compare like with like</dt><dd>Run both rules on the same customers and weeks. Log the rule version, segment, outcome, and reason for each case gained or lost. Keep scenario changes separate from changes to the data feed.</dd>
+          <dt>Define the outcome</dt><dd>“Worth follow-up” means the file contains enough evidence for further investigation. The worked example assumes 84 such cases with known fictional outcomes. The counts illustrate a decision; they are not the results of a bank back-test.</dd>
+        </dl>
+      </details>
+
+      <h2 id="coverage">Read the cases on both sides of the line</h2>
+      <p>I would start with an above-the-line review of existing alerts, including routine supplier payments that consume capacity. For below-the-line testing, I would prioritise cases near the new cutoff and cases the baseline catches but the candidate drops. I would also sample farther below the cutoff to look for gaps shared by both rules. Boundary samples tell me what changed. A broader, appropriately designed sample helps me assess how much of the rest of the population I can speak for.</p>
+      <p>In the worked month, the candidate increases coverage from <strong>54 to 60 of 84</strong> cases worth follow-up while cutting total alert volume by <strong>9%</strong>. The gain comes from retail. Small-business coverage drops from <strong>30 to 28 of 44</strong>. I would ask an independent reviewer to assess a sample of the gained and lost files without seeing which version flagged them first.</p>
+
+      <details class="investigation-document investigation-note">
+        <summary><span class="payment-ref">02 · Below-the-line exception</span><strong>Inspect a case the candidate would miss</strong></summary>
+        <p><strong>SB-017 · Fictional distributor.</strong> The weekly outflow was elevated enough to fire the baseline and fell below the proposed business cutoff. At intake, the recipient was new. In the illustrative follow-up, the distributor could reconcile its usual supplier payments but had no purchase order or service record for this beneficiary.</p>
+        <p>The amount-based rule compresses all of that context into one score. Before raising the business threshold, I would test beneficiary novelty alongside deviations from the customer profile, then inspect both cases lost by the candidate. That gives the reviewer a specific coverage gap to challenge.</p>
+      </details>
+
+      <h2 id="governance">The decision I would take to governance</h2>
+      <p>I would recommend a <strong>shadow run</strong> and keep the existing rule live. During the shadow period, I would track review capacity and the cases that change status in each segment. A proposal to switch would need an agreed way to preserve coverage for the business cases we identified, an independent check of the methodology, and a named owner for monitoring after rollout.</p>
+
+      <details class="investigation-document investigation-note" open>
+        <summary><span class="payment-ref">03 · Proposed decision memo</span><strong>Read the recommendation and approval conditions</strong></summary>
+        <dl>
+          <dt>Recommendation</dt><dd>Approve shadow evaluation only. Retain the baseline for operational alerts while the small-business coverage gap is investigated.</dd>
+          <dt>Workstream ownership</dt><dd>I would own scope, the repeatable test specification, the review meeting and the decision log. Operations would assess workload, financial crime compliance would agree material coverage criteria, and an independent reviewer would challenge the rule and reproduce the results.</dd>
+          <dt>Evidence for approval</dt><dd>Versioned thresholds and rationale, data-quality checks, reproducible results by segment, sample case outcomes, and a record of open issues and their owners.</dd>
+          <dt>Post-change review</dt><dd>Track alert volumes and case yield by segment after rollout. Set a review date, record what would trigger a rollback, and retain the baseline configuration for restoration.</dd>
+          <dt>Singapore reference</dt><dd>MAS guidance for banks discusses documenting and independently validating monitoring parameters and thresholds, and reviewing their appropriateness periodically. <a class="article-ref" href="https://www.mas.gov.sg/-/media/amld-amendments---30-june-2025/guidelines-to-mas-notice-626.pdf#page=26">Guidelines to MAS Notice 626, §6-10-12</a></dd>
+        </dl>
+      </details>
+
+      <p>In my <a class="article-ref" href="./fraud-complaint-triage.html">complaint triage study</a>, I worked with reports already in the queue. This case moves the decision upstream. Before changing what investigators can see, I want to know which customer groups benefit, which cases disappear, and who can reproduce the decision.</p>
+    </article>
+  </main>
+</body>
+</html>

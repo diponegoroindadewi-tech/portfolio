@@ -1,0 +1,1661 @@
+{
+  "reports": 1000,
+  "candidates": 740,
+  "duplicates": 130,
+  "reviewWorthy": 112,
+  "weights": [
+    1,
+    1,
+    1
+  ],
+  "developmentTry": [
+    {
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "found": 27
+    },
+    {
+      "weights": [
+        2,
+        3,
+        2
+      ],
+      "found": 27
+    },
+    {
+      "weights": [
+        3,
+        2,
+        1
+      ],
+      "found": 27
+    },
+    {
+      "weights": [
+        1,
+        2,
+        3
+      ],
+      "found": 27
+    }
+  ],
+  "comparison": [
+    {
+      "capacity": 25,
+      "fifo": 2,
+      "ranked": 18
+    },
+    {
+      "capacity": 26,
+      "fifo": 2,
+      "ranked": 19
+    },
+    {
+      "capacity": 27,
+      "fifo": 2,
+      "ranked": 19
+    },
+    {
+      "capacity": 28,
+      "fifo": 2,
+      "ranked": 20
+    },
+    {
+      "capacity": 29,
+      "fifo": 2,
+      "ranked": 21
+    },
+    {
+      "capacity": 30,
+      "fifo": 3,
+      "ranked": 22
+    },
+    {
+      "capacity": 31,
+      "fifo": 3,
+      "ranked": 22
+    },
+    {
+      "capacity": 32,
+      "fifo": 3,
+      "ranked": 22
+    },
+    {
+      "capacity": 33,
+      "fifo": 3,
+      "ranked": 23
+    },
+    {
+      "capacity": 34,
+      "fifo": 3,
+      "ranked": 24
+    },
+    {
+      "capacity": 35,
+      "fifo": 4,
+      "ranked": 25
+    },
+    {
+      "capacity": 36,
+      "fifo": 4,
+      "ranked": 26
+    },
+    {
+      "capacity": 37,
+      "fifo": 4,
+      "ranked": 27
+    },
+    {
+      "capacity": 38,
+      "fifo": 5,
+      "ranked": 28
+    },
+    {
+      "capacity": 39,
+      "fifo": 5,
+      "ranked": 28
+    },
+    {
+      "capacity": 40,
+      "fifo": 5,
+      "ranked": 29
+    },
+    {
+      "capacity": 41,
+      "fifo": 5,
+      "ranked": 30
+    },
+    {
+      "capacity": 42,
+      "fifo": 6,
+      "ranked": 30
+    },
+    {
+      "capacity": 43,
+      "fifo": 6,
+      "ranked": 30
+    },
+    {
+      "capacity": 44,
+      "fifo": 6,
+      "ranked": 31
+    },
+    {
+      "capacity": 45,
+      "fifo": 7,
+      "ranked": 32
+    },
+    {
+      "capacity": 46,
+      "fifo": 8,
+      "ranked": 32
+    },
+    {
+      "capacity": 47,
+      "fifo": 8,
+      "ranked": 33
+    },
+    {
+      "capacity": 48,
+      "fifo": 8,
+      "ranked": 34
+    },
+    {
+      "capacity": 49,
+      "fifo": 8,
+      "ranked": 34
+    },
+    {
+      "capacity": 50,
+      "fifo": 9,
+      "ranked": 34
+    },
+    {
+      "capacity": 51,
+      "fifo": 9,
+      "ranked": 34
+    },
+    {
+      "capacity": 52,
+      "fifo": 9,
+      "ranked": 35
+    },
+    {
+      "capacity": 53,
+      "fifo": 9,
+      "ranked": 36
+    },
+    {
+      "capacity": 54,
+      "fifo": 9,
+      "ranked": 36
+    },
+    {
+      "capacity": 55,
+      "fifo": 9,
+      "ranked": 36
+    },
+    {
+      "capacity": 56,
+      "fifo": 9,
+      "ranked": 36
+    },
+    {
+      "capacity": 57,
+      "fifo": 10,
+      "ranked": 36
+    },
+    {
+      "capacity": 58,
+      "fifo": 11,
+      "ranked": 36
+    },
+    {
+      "capacity": 59,
+      "fifo": 11,
+      "ranked": 37
+    },
+    {
+      "capacity": 60,
+      "fifo": 11,
+      "ranked": 37
+    },
+    {
+      "capacity": 61,
+      "fifo": 11,
+      "ranked": 37
+    },
+    {
+      "capacity": 62,
+      "fifo": 11,
+      "ranked": 37
+    },
+    {
+      "capacity": 63,
+      "fifo": 11,
+      "ranked": 37
+    },
+    {
+      "capacity": 64,
+      "fifo": 11,
+      "ranked": 37
+    },
+    {
+      "capacity": 65,
+      "fifo": 12,
+      "ranked": 37
+    },
+    {
+      "capacity": 66,
+      "fifo": 12,
+      "ranked": 37
+    },
+    {
+      "capacity": 67,
+      "fifo": 12,
+      "ranked": 37
+    },
+    {
+      "capacity": 68,
+      "fifo": 12,
+      "ranked": 37
+    },
+    {
+      "capacity": 69,
+      "fifo": 12,
+      "ranked": 38
+    },
+    {
+      "capacity": 70,
+      "fifo": 12,
+      "ranked": 38
+    },
+    {
+      "capacity": 71,
+      "fifo": 12,
+      "ranked": 38
+    },
+    {
+      "capacity": 72,
+      "fifo": 12,
+      "ranked": 38
+    },
+    {
+      "capacity": 73,
+      "fifo": 13,
+      "ranked": 38
+    },
+    {
+      "capacity": 74,
+      "fifo": 13,
+      "ranked": 38
+    },
+    {
+      "capacity": 75,
+      "fifo": 13,
+      "ranked": 38
+    },
+    {
+      "capacity": 76,
+      "fifo": 13,
+      "ranked": 38
+    },
+    {
+      "capacity": 77,
+      "fifo": 13,
+      "ranked": 38
+    },
+    {
+      "capacity": 78,
+      "fifo": 13,
+      "ranked": 39
+    },
+    {
+      "capacity": 79,
+      "fifo": 13,
+      "ranked": 40
+    },
+    {
+      "capacity": 80,
+      "fifo": 13,
+      "ranked": 40
+    },
+    {
+      "capacity": 81,
+      "fifo": 13,
+      "ranked": 40
+    },
+    {
+      "capacity": 82,
+      "fifo": 13,
+      "ranked": 40
+    },
+    {
+      "capacity": 83,
+      "fifo": 13,
+      "ranked": 40
+    },
+    {
+      "capacity": 84,
+      "fifo": 13,
+      "ranked": 40
+    },
+    {
+      "capacity": 85,
+      "fifo": 13,
+      "ranked": 41
+    },
+    {
+      "capacity": 86,
+      "fifo": 13,
+      "ranked": 41
+    },
+    {
+      "capacity": 87,
+      "fifo": 13,
+      "ranked": 41
+    },
+    {
+      "capacity": 88,
+      "fifo": 13,
+      "ranked": 41
+    },
+    {
+      "capacity": 89,
+      "fifo": 13,
+      "ranked": 42
+    },
+    {
+      "capacity": 90,
+      "fifo": 13,
+      "ranked": 42
+    },
+    {
+      "capacity": 91,
+      "fifo": 13,
+      "ranked": 42
+    },
+    {
+      "capacity": 92,
+      "fifo": 13,
+      "ranked": 42
+    },
+    {
+      "capacity": 93,
+      "fifo": 13,
+      "ranked": 42
+    },
+    {
+      "capacity": 94,
+      "fifo": 13,
+      "ranked": 43
+    },
+    {
+      "capacity": 95,
+      "fifo": 13,
+      "ranked": 43
+    },
+    {
+      "capacity": 96,
+      "fifo": 13,
+      "ranked": 44
+    },
+    {
+      "capacity": 97,
+      "fifo": 13,
+      "ranked": 45
+    },
+    {
+      "capacity": 98,
+      "fifo": 13,
+      "ranked": 46
+    },
+    {
+      "capacity": 99,
+      "fifo": 13,
+      "ranked": 47
+    },
+    {
+      "capacity": 100,
+      "fifo": 14,
+      "ranked": 48
+    }
+  ],
+  "audit": [
+    {
+      "id": "W2-E579",
+      "allegation": "Fake storefront",
+      "fifoRank": 2,
+      "scoreRank": 159,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E099",
+      "allegation": "Fake storefront",
+      "fifoRank": 25,
+      "scoreRank": 52,
+      "score": 2,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E006",
+      "allegation": "Fake storefront",
+      "fifoRank": 30,
+      "scoreRank": 53,
+      "score": 2,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E176",
+      "allegation": "Impersonation",
+      "fifoRank": 35,
+      "scoreRank": 170,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E194",
+      "allegation": "Fake storefront",
+      "fifoRank": 38,
+      "scoreRank": 4,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E380",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 42,
+      "scoreRank": 5,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E679",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 45,
+      "scoreRank": 6,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 3,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E366",
+      "allegation": "Fake storefront",
+      "fifoRank": 46,
+      "scoreRank": 456,
+      "score": 0,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": false,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E243",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 50,
+      "scoreRank": 172,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E431",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 57,
+      "scoreRank": 174,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E024",
+      "allegation": "Fake storefront",
+      "fifoRank": 58,
+      "scoreRank": 175,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E326",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 65,
+      "scoreRank": 7,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E370",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 73,
+      "scoreRank": 472,
+      "score": 0,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": false,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E441",
+      "allegation": "Fake storefront",
+      "fifoRank": 100,
+      "scoreRank": 59,
+      "score": 2,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E638",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 107,
+      "scoreRank": 191,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E485",
+      "allegation": "Fake storefront",
+      "fifoRank": 134,
+      "scoreRank": 208,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E186",
+      "allegation": "Impersonation",
+      "fifoRank": 138,
+      "scoreRank": 497,
+      "score": 0,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": false,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E066",
+      "allegation": "Impersonation",
+      "fifoRank": 156,
+      "scoreRank": 1,
+      "score": 4,
+      "sources": 3,
+      "reportCount": 4,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E109",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 157,
+      "scoreRank": 9,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E170",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 161,
+      "scoreRank": 219,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E072",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 164,
+      "scoreRank": 10,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 3,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E162",
+      "allegation": "Impersonation",
+      "fifoRank": 165,
+      "scoreRank": 69,
+      "score": 2,
+      "sources": 1,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E550",
+      "allegation": "Impersonation",
+      "fifoRank": 167,
+      "scoreRank": 223,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": false,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E498",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 181,
+      "scoreRank": 231,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E025",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 186,
+      "scoreRank": 235,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E722",
+      "allegation": "Impersonation",
+      "fifoRank": 192,
+      "scoreRank": 239,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E275",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 204,
+      "scoreRank": 12,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E184",
+      "allegation": "Impersonation",
+      "fifoRank": 220,
+      "scoreRank": 78,
+      "score": 2,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": false,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E305",
+      "allegation": "Fake storefront",
+      "fifoRank": 221,
+      "scoreRank": 79,
+      "score": 2,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E708",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 227,
+      "scoreRank": 250,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": false,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E518",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 242,
+      "scoreRank": 15,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E033",
+      "allegation": "Impersonation",
+      "fifoRank": 244,
+      "scoreRank": 85,
+      "score": 2,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E392",
+      "allegation": "Impersonation",
+      "fifoRank": 246,
+      "scoreRank": 16,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 3,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E574",
+      "allegation": "Fake storefront",
+      "fifoRank": 257,
+      "scoreRank": 259,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E348",
+      "allegation": "Impersonation",
+      "fifoRank": 262,
+      "scoreRank": 17,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E347",
+      "allegation": "Fake storefront",
+      "fifoRank": 265,
+      "scoreRank": 263,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E223",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 275,
+      "scoreRank": 18,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 3,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E587",
+      "allegation": "Impersonation",
+      "fifoRank": 276,
+      "scoreRank": 89,
+      "score": 2,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E633",
+      "allegation": "Impersonation",
+      "fifoRank": 287,
+      "scoreRank": 94,
+      "score": 2,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E546",
+      "allegation": "Impersonation",
+      "fifoRank": 292,
+      "scoreRank": 270,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": false,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E414",
+      "allegation": "Fake storefront",
+      "fifoRank": 293,
+      "scoreRank": 271,
+      "score": 1,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": false,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E482",
+      "allegation": "Fake storefront",
+      "fifoRank": 294,
+      "scoreRank": 19,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E249",
+      "allegation": "Fake storefront",
+      "fifoRank": 301,
+      "scoreRank": 96,
+      "score": 2,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": false,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E375",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 303,
+      "scoreRank": 97,
+      "score": 2,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": false,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E721",
+      "allegation": "Fake storefront",
+      "fifoRank": 308,
+      "scoreRank": 98,
+      "score": 2,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E528",
+      "allegation": "Fake storefront",
+      "fifoRank": 314,
+      "scoreRank": 559,
+      "score": 0,
+      "sources": 1,
+      "reportCount": 2,
+      "identifierMatch": false,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E643",
+      "allegation": "Impersonation",
+      "fifoRank": 316,
+      "scoreRank": 21,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E054",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 324,
+      "scoreRank": 566,
+      "score": 0,
+      "sources": 1,
+      "reportCount": 2,
+      "identifierMatch": false,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E697",
+      "allegation": "Fake storefront",
+      "fifoRank": 327,
+      "scoreRank": 99,
+      "score": 2,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": false,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E442",
+      "allegation": "Fake storefront",
+      "fifoRank": 330,
+      "scoreRank": 23,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E149",
+      "allegation": "Impersonation",
+      "fifoRank": 333,
+      "scoreRank": 100,
+      "score": 2,
+      "sources": 2,
+      "reportCount": 3,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E438",
+      "allegation": "Fake storefront",
+      "fifoRank": 336,
+      "scoreRank": 281,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E199",
+      "allegation": "Fake storefront",
+      "fifoRank": 346,
+      "scoreRank": 103,
+      "score": 2,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E367",
+      "allegation": "Impersonation",
+      "fifoRank": 349,
+      "scoreRank": 104,
+      "score": 2,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E737",
+      "allegation": "Impersonation",
+      "fifoRank": 357,
+      "scoreRank": 106,
+      "score": 2,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E688",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 359,
+      "scoreRank": 25,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 3,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E591",
+      "allegation": "Fake storefront",
+      "fifoRank": 360,
+      "scoreRank": 285,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E222",
+      "allegation": "Fake storefront",
+      "fifoRank": 366,
+      "scoreRank": 26,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E673",
+      "allegation": "Impersonation",
+      "fifoRank": 367,
+      "scoreRank": 286,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E475",
+      "allegation": "Impersonation",
+      "fifoRank": 373,
+      "scoreRank": 587,
+      "score": 0,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": false,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E142",
+      "allegation": "Fake storefront",
+      "fifoRank": 386,
+      "scoreRank": 113,
+      "score": 2,
+      "sources": 2,
+      "reportCount": 3,
+      "identifierMatch": false,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E188",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 395,
+      "scoreRank": 2,
+      "score": 4,
+      "sources": 3,
+      "reportCount": 3,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E046",
+      "allegation": "Impersonation",
+      "fifoRank": 402,
+      "scoreRank": 302,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E460",
+      "allegation": "Impersonation",
+      "fifoRank": 414,
+      "scoreRank": 305,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": false,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E624",
+      "allegation": "Fake storefront",
+      "fifoRank": 428,
+      "scoreRank": 310,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E462",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 434,
+      "scoreRank": 314,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E034",
+      "allegation": "Fake storefront",
+      "fifoRank": 439,
+      "scoreRank": 28,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 3,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E253",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 456,
+      "scoreRank": 324,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E714",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 459,
+      "scoreRank": 327,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E220",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 468,
+      "scoreRank": 332,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": false,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E341",
+      "allegation": "Fake storefront",
+      "fifoRank": 480,
+      "scoreRank": 29,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 3,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E463",
+      "allegation": "Fake storefront",
+      "fifoRank": 481,
+      "scoreRank": 30,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 3,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E502",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 483,
+      "scoreRank": 335,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E324",
+      "allegation": "Fake storefront",
+      "fifoRank": 484,
+      "scoreRank": 125,
+      "score": 2,
+      "sources": 2,
+      "reportCount": 3,
+      "identifierMatch": false,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E135",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 501,
+      "scoreRank": 127,
+      "score": 2,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E073",
+      "allegation": "Impersonation",
+      "fifoRank": 502,
+      "scoreRank": 33,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 3,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E165",
+      "allegation": "Impersonation",
+      "fifoRank": 506,
+      "scoreRank": 34,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 3,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E618",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 520,
+      "scoreRank": 350,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E437",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 521,
+      "scoreRank": 35,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E190",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 522,
+      "scoreRank": 351,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E593",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 528,
+      "scoreRank": 131,
+      "score": 2,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E404",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 530,
+      "scoreRank": 355,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": false,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E148",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 531,
+      "scoreRank": 356,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E654",
+      "allegation": "Impersonation",
+      "fifoRank": 536,
+      "scoreRank": 357,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E226",
+      "allegation": "Fake storefront",
+      "fifoRank": 537,
+      "scoreRank": 36,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E152",
+      "allegation": "Impersonation",
+      "fifoRank": 553,
+      "scoreRank": 365,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": false,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E445",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 565,
+      "scoreRank": 37,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 3,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E471",
+      "allegation": "Impersonation",
+      "fifoRank": 566,
+      "scoreRank": 38,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E515",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 567,
+      "scoreRank": 3,
+      "score": 4,
+      "sources": 3,
+      "reportCount": 4,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E288",
+      "allegation": "Fake storefront",
+      "fifoRank": 597,
+      "scoreRank": 138,
+      "score": 2,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": false,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E323",
+      "allegation": "Impersonation",
+      "fifoRank": 598,
+      "scoreRank": 139,
+      "score": 2,
+      "sources": 1,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E260",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 603,
+      "scoreRank": 378,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": false,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E200",
+      "allegation": "Impersonation",
+      "fifoRank": 609,
+      "scoreRank": 382,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E517",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 611,
+      "scoreRank": 140,
+      "score": 2,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E132",
+      "allegation": "Impersonation",
+      "fifoRank": 615,
+      "scoreRank": 386,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E486",
+      "allegation": "Impersonation",
+      "fifoRank": 632,
+      "scoreRank": 40,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E129",
+      "allegation": "Fake storefront",
+      "fifoRank": 637,
+      "scoreRank": 698,
+      "score": 0,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": false,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E596",
+      "allegation": "Impersonation",
+      "fifoRank": 650,
+      "scoreRank": 41,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E032",
+      "allegation": "Fake storefront",
+      "fifoRank": 665,
+      "scoreRank": 403,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": false,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E174",
+      "allegation": "Impersonation",
+      "fifoRank": 668,
+      "scoreRank": 147,
+      "score": 2,
+      "sources": 1,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E274",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 672,
+      "scoreRank": 148,
+      "score": 2,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E038",
+      "allegation": "Fake storefront",
+      "fifoRank": 677,
+      "scoreRank": 44,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E495",
+      "allegation": "Fake storefront",
+      "fifoRank": 679,
+      "scoreRank": 45,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E651",
+      "allegation": "Fake storefront",
+      "fifoRank": 694,
+      "scoreRank": 151,
+      "score": 2,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": false,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E185",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 698,
+      "scoreRank": 415,
+      "score": 1,
+      "sources": 2,
+      "reportCount": 3,
+      "identifierMatch": false,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E506",
+      "allegation": "Impersonation",
+      "fifoRank": 705,
+      "scoreRank": 47,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 3,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E008",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 710,
+      "scoreRank": 154,
+      "score": 2,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E303",
+      "allegation": "Fake storefront",
+      "fifoRank": 720,
+      "scoreRank": 155,
+      "score": 2,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E385",
+      "allegation": "Fake storefront",
+      "fifoRank": 723,
+      "scoreRank": 424,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E508",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 725,
+      "scoreRank": 425,
+      "score": 1,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": false
+    },
+    {
+      "id": "W2-E509",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 727,
+      "scoreRank": 48,
+      "score": 3,
+      "sources": 2,
+      "reportCount": 2,
+      "identifierMatch": true,
+      "supportingRecord": true
+    },
+    {
+      "id": "W2-E297",
+      "allegation": "Advance-fee scam",
+      "fifoRank": 731,
+      "scoreRank": 157,
+      "score": 2,
+      "sources": 1,
+      "reportCount": 1,
+      "identifierMatch": true,
+      "supportingRecord": true
+    }
+  ]
+}
